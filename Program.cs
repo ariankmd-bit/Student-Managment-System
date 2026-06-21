@@ -30,7 +30,7 @@ while (true)
         Console.Write("Major: ");
         string major = Console.ReadLine();
 
-        Student student = new Student(id, firstName, lastName, age, major);
+        Student student = new Student (id, firstName, lastName, age, major,StudentStatus.Active);
 
         service.AddStudent(student);
     }
